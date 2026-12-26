@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="中国 · 高清",CCTV-1 (1920×1080)
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" group-title="中国 · 高清",CGTN (1920×1080)
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" group-title="中国 · 高清",CGTN Documentary (1920×1080)
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn" group-title="中国 · 高清",Zhejiang TV International (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-id="Shangyu1.cn" group-title="中国 · 高清",上虞1新闻综合 (1920×1080)
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-id="ABN.kr" group-title="韩国 · 高清",ABN TV (1280×720)
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="GugakTV.kr" group-title="韩国 · 高清",GugakTV 국악방송 (1920×1080)
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr" group-title="韩国 · 高清",HLAO-DTV (1280×720)
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" group-title="韩国 · 高清",HLCG-DTV (1280×720)
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" group-title="韩国 · 高清",HLKJ-DTV (1280×720)
+https://media.jibs.co.kr/stream/1/play.m3u8
+#EXTINF:-1 tvg-id="KTV.kr" group-title="韩国 · 高清",Korea TV (1920×1080)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr" group-title="韩国 · 高清",MBC Daejeon (1280×720)
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="OUN.kr" group-title="韩国 · 高清",OUN (1920×1080)
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr" group-title="韩国 · 高清",SBS KBC (1280×720)
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr" group-title="韩国 · 高清",SBS UBC (1280×720)
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr" group-title="韩国 · 高清",TBS Seoul (1920×1080)
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="之江纪录" group-title="中国 · 高清",之江纪录 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江教科" group-title="中国 · 高清",浙江教科 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江新闻" group-title="中国 · 高清",浙江新闻 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江民生" group-title="中国 · 高清",浙江民生 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江经济" group-title="中国 · 高清",浙江经济 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江钱江" group-title="中国 · 高清",浙江钱江 (1920×1080)
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
