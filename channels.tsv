@@ -1,0 +1,47 @@
+中国	CCTV1.cn	CCTV-1	https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+中国	CGTN.cn	CGTN	https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+中国	CGTNDocumentary.cn	CGTN Documentary	https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+中国	ZhejiangInternationalChannel.cn	Zhejiang TV International	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+中国	Shangyu1.cn	上虞1新闻综合	https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+韩国	ABN.kr	ABN TV	https://vod2.abn.co.kr/IPHONE/abn.m3u8
+韩国	ArirangTV.kr	Arirang TV Korea	https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
+韩国	ArirangTV.kr	Arirang TV UN	https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+韩国	ArirangTV.kr	Arirang TV World	https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+韩国	EBS1TV.kr	EBS 1	https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+韩国	EBS2TV.kr	EBS 2	https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+韩国	EBSEnglish.kr	EBS E	https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+韩国	EBSKids.kr	EBS kids	https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+韩国	EBSPlus1.kr	EBS+ 1	https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+韩国	EBSPlus2.kr	EBS+ 2	https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+韩国	GugakTV.kr	GugakTV 국악방송	https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+韩国	HLAODTV.kr	HLAO-DTV	https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
+韩国	HLCGDTV.kr	HLCG-DTV	https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+韩国	HLKJDTV.kr	HLKJ-DTV	https://media.jibs.co.kr/stream/1/play.m3u8
+韩国	KTV.kr	Korea TV	https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+韩国	HLKUDTV.kr	MBC Busan	https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8
+韩国	HLANDTV.kr	MBC Chuncheon	https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+韩国	HLCQDTV.kr	MBC Daejeon	https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+韩国	HLCNDTV.kr	MBC Gwangju	https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
+韩国	HLAJDTV.kr	MBC Jeju	https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+韩国	HLCXDTV.kr	MBC Jeonju	https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8
+韩国	HLQSDTV.kr	OBS Gyeongin TV	https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8
+韩国	OUN.kr	OUN	https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+韩国	HLDHDTV.kr	SBS KBC	https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+韩国	HLDGDTV.kr	SBS KNN	https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
+韩国	HLDPDTV.kr	SBS UBC	https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+韩国	TBSTV.kr	TBS Seoul	https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+中国	之江纪录	之江纪录	https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+中国	南京少儿	南京少儿	https://live.nbs.cn/channels/njtv/sepd/m3u8:500k/live.m3u8
+中国	南京教科	南京教科	https://live.nbs.cn/channels/njtv/jkpd/m3u8:500k/live.m3u8
+中国	武进新闻	武进新闻	https://live.wjyanghu.com/live/CH1.m3u8
+中国	武进生活	武进生活	https://live.wjyanghu.com/live/CH2.m3u8
+中国	江苏 Ⅰ 连云港公共	江苏 Ⅰ 连云港公共	https://live.lyg1.com/ggpd/sd/live.m3u8
+中国	江苏 Ⅰ 连云港综合	江苏 Ⅰ 连云港综合	https://live.lyg1.com/zhpd/sd/live.m3u8
+中国	浙江教科	浙江教科	https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+中国	浙江新闻	浙江新闻	https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+中国	浙江民生	浙江民生	https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+中国	浙江经济	浙江经济	https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+中国	浙江钱江	浙江钱江	https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+中国	甘肃公共	甘肃公共	https://hls.gstv.com.cn/49048r/3t5xyc.m3u8
+中国	甘肃移动	甘肃移动	https://hls.gstv.com.cn/49048r/y72q36.m3u8
+中国	CGTN.cn	CGTN English	https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
