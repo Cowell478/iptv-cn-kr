@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="HunanTV.cn" group-title="中国 · 高清",湖南卫视 (1920×1080)
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" group-title="中国 · 高清",CCTV-1 (1920×1080)
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" group-title="中国 · 高清",CGTN (1920×1080)
