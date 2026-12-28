@@ -27,6 +27,8 @@ https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 https://media.jibs.co.kr/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="KTV.kr" group-title="韩国 · 高清",Korea TV (1920×1080)
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr" group-title="韩国 · 高清",MBC Chuncheon (1920×1080)
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCQDTV.kr" group-title="韩国 · 高清",MBC Daejeon (1280×720)
 https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="OUN.kr" group-title="韩国 · 高清",OUN (1920×1080)
