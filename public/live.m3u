@@ -11,10 +11,10 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn" group-title="中国 · 高清",Zhejiang TV International (1920×1080)
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-id="Shangyu1.cn" group-title="中国 · 高清",上虞1新闻综合 (1920×1080)
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-id="ABN.kr" group-title="韩国 · 高清",ABN TV (1280×720)
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr" group-title="韩国 · 高清",Arirang TV UN (1920×1080)
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="GugakTV.kr" group-title="韩国 · 高清",GugakTV 국악방송 (1920×1080)
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr" group-title="韩国 · 高清",HLAO-DTV (1280×720)
